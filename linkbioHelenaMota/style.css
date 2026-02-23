@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #cbbda6;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.card {
+  background: #0e0e12;
+  border-radius: 30px;
+  padding: 30px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.foto {
+  width: 190px;
+  height: 80px;
+}
+
+.info h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.info span {
+  color: #ff0000;
+}
+
+.info p {
+  font-size: 10px;
+  color: #aaa;
+  margin-top: 5px;
+  font-family: Geologica;
+}
+
+.cta-text p{
+  margin: 30px 0;
+  font-size: 19px;
+  font-family:Geologica;
+}
+
+.cta-text span {
+  color: #ff0000;
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff0000;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  font-family: Geologica;
+}
+
+.btn:hover {
+  background: #cc0000;
+  transform: scale(1.05);
+}
+.logohonda img{
+  width: 60px;
+  margin-top: 45px;
+}
+
+/* Responsividade */
+
+@media (min-width: 768px) {
+  body {
+    padding: 40px;
+  }
+
+  .card {
+    padding: 40px;
+  }
+
+  .info h1 {
+    font-size: 32px;
+  }
+
+  .cta-text {
+    font-size: 20px;
+  }
+}
